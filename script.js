@@ -22,7 +22,7 @@ async function sendMessage() {
     chatBox.scrollTop = chatBox.scrollHeight;
 
     try {
-        const response = await fetch("http://127.0.0.1:8000/chat", {
+        const response = await fetch("https://healthcare-chatbot-w7wj.onrender.com/chat", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
